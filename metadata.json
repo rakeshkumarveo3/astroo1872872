@@ -1,0 +1,5 @@
+{
+  "name": "Dasha Marg",
+  "description": "Authentic Indian Vedic Astrology platform powered by Swiss Ephemeris with live astrologer consultations, Kundli, Panchang, calculators, and spiritual store.",
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
